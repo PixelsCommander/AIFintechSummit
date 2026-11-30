@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Fintech Summit — Madrid, April 2027</title>
+  <meta name="description" content="Europe’s AI event for the financial industry. Meet the practitioners and innovators behind FinTech AI adoption. Madrid, April 2027.">
+  <meta name="theme-color" content="#0A0A0B">
+
+  <!-- Social sharing. TODO: set the final URL and a 1200×630 share image. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI Fintech Summit — Madrid, April 2027">
+  <meta property="og:description" content="Europe’s AI event for the financial industry. Meet the practitioners and innovators behind FinTech AI adoption.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="#top" aria-label="AI Fintech Summit — home">
+        <span class="logo__mark" aria-hidden="true">AI</span>
+        <span class="logo__text" aria-hidden="true">Fintech<br>Summit</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="#topics">Topics</a></li>
+          <!-- TODO: #speakers and #sponsors have no sections yet. -->
+          <!--<li class="site-nav__item"><a class="site-nav__link" href="#speakers">Speakers</a></li>-->
+          <!--<li class="site-nav__item"><a class="site-nav__link" href="#location">Location</a></li>-->
+          <!--<li class="site-nav__item"><a class="site-nav__link" href="#sponsors">Sponsors</a></li>-->
+        </ul>
+        <a class="btn btn--small btn--primary-strong" href="#tickets">Tickets</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <img class="hero__photo hero__photo--audience" src="images/hero-audience.jpg" alt="" width="980" height="1327" decoding="async">
+        <img class="hero__photo hero__photo--stage" src="images/hero-speaker-stage.jpg" alt="" width="707" height="1400" fetchpriority="high" decoding="async">
+        <img class="hero__photo hero__photo--mic" src="images/hero-speaker-mic.jpg" alt="" width="892" height="1400" decoding="async">
+        <img class="hero__photo hero__photo--podium" src="images/hero-speaker-podium.jpg" alt="" width="771" height="1170" fetchpriority="high" decoding="async">
+      </div>
+
+      <div class="container hero__content">
+        <p class="hero__meta">
+          <span class="hero__city">Madrid</span>
+          <span class="hero__divider" aria-hidden="true"></span>
+          <span>April 2027</span>
+        </p>
+
+        <h1 class="hero__title" id="hero-title">Europe’s <span class="text-accent">AI</span> event for the financial industry</h1>
+
+        <p class="hero__lead">Meet the practitioners and innovators behind FinTech AI adoption.</p>
+
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#tickets">Reserve a seat</a>
+          <!-- TODO: point at the sponsorship page or contact. -->
+          <a class="btn btn--outline" href="#tickets">Become a sponsor</a>
+        </div>
+
+        <dl class="stats">
+          <div class="stats__item">
+            <dt class="stats__label">Speakers</dt>
+            <dd class="stats__value">10</dd>
+          </div>
+          <div class="stats__item">
+            <dt class="stats__label">Attendees</dt>
+            <dd class="stats__value">200</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section">
+      <div class="container split split--center">
+        <div class="stack">
+          <h2 class="heading heading--md">Learn what is coming for financial tech companies and what teams ahead of the curve are already doing</h2>
+          <p class="text-muted measure">Which AI investments are paying off in fintech? Meet the founders, engineers and product leaders putting AI to work in financial services. Hear what they shipped, what it took to earn their customers’ trust, and what they would do differently.</p>
+        </div>
+        <figure class="photo photo--wide">
+          <img src="images/networking.jpg" alt="Two attendees talking over coffee between sessions" width="1541" height="900" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Topics -->
+    <section class="section section--flush-top" id="topics" aria-labelledby="topics-title">
+      <div class="container">
+        <h2 class="heading heading--lg heading--ruled" id="topics-title">Topics</h2>
+        <ol class="topics">
+          <li class="topics__item">Agentic Commerce &amp; Payments</li>
+          <li class="topics__item">Security</li>
+          <li class="topics__item">Fraud, Deepfakes &amp; Digital Identity</li>
+          <li class="topics__item">Customer Support Automation</li>
+          <li class="topics__item">Operating Costs &amp; Margins</li>
+          <li class="topics__item">AI in Lending &amp; Underwriting</li>
+          <li class="topics__item">Regulation &amp; Accountability</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="band" aria-labelledby="newsletter-title">
+      <div class="container split split--center band__inner">
+        <h2 class="heading heading--sm" id="newsletter-title">Don’t miss special offers. Subscribe to the mailing list.</h2>
+
+        <div class="stack">
+          <!-- TODO: set action to your mailing-list endpoint. -->
+          <form class="subscribe" action="#" method="post">
+            <label class="label" for="email">Your email</label>
+            <div class="subscribe__row">
+              <input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="name@company.com" required>
+              <button class="btn btn--light" type="submit">Subscribe</button>
+            </div>
+          </form>
+
+          <p class="follow">
+            <span class="follow__label">Follow us:</span>
+            <!-- TODO: add the real profile URLs. -->
+            <a class="follow__link" href="#">LinkedIn</a>
+            <a class="follow__link" href="#">Instagram</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Madrid -->
+    <section class="section" id="location" aria-labelledby="location-title">
+      <div class="container">
+        <h2 class="heading heading--lg heading--ruled" id="location-title">Why join us in Madrid?</h2>
+        <ol class="cards">
+          <li class="card">
+            <h3 class="card__title">10 talks from practitioners</h3>
+            <p class="card__text">Hear the decisions behind the launch, including the approaches speakers tried, dropped or would change.</p>
+          </li>
+          <li class="card">
+            <h3 class="card__title">Central Madrid location</h3>
+            <p class="card__text">Bring colleagues, meet partners, spend the day with the fintech community in the heart of Spain.</p>
+          </li>
+          <li class="card">
+            <h3 class="card__title">Networking drinks after the talks</h3>
+            <p class="card__text">Pick up a conversation from the stage, ask a follow-up question or find out how another team handled the problem you’re working on.</p>
+          </li>
+          <li class="card">
+            <h3 class="card__title">200 people working on the same questions</h3>
+            <p class="card__text">Meet fintech founders, product leaders and engineers. Find peers who can talk through the business case and the implementation details.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Bring your team -->
+    <section class="section section--flush-top section--last" id="tickets" aria-labelledby="tickets-title">
+      <div class="container split">
+        <figure class="photo photo--tall">
+          <img src="images/audience.jpg" alt="Audience seated in rows, watching a talk" width="1067" height="1000" loading="lazy" decoding="async">
+        </figure>
+        <div class="stack stack--tight">
+          <h2 class="heading heading--lg" id="tickets-title">Bring your team</h2>
+          <p class="text-muted">A founder sees a chance to approve loans faster. The risk lead wants to know which borrowers the model gets wrong. Engineering needs to know when to send an application to a human reviewer. Bring the people who make that decision together.</p>
+          <p class="text-muted">Compare how other fintechs are using AI in lending, payments and fraud prevention. Come back with a shared view of what’s worth testing, what safeguards you’ll need and how you’ll measure the result.</p>
+          <p class="text-strong">Team discounts start at 3 tickets.</p>
+          <div class="btn-row">
+            <!-- TODO: link to the team-quote form or a mailto address. -->
+            <a class="btn btn--outline" href="#">Get a team quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
